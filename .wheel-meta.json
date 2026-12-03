@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1069,
+  "structure": "umbrella",
+  "slug": "homeloanbrokernorthbrisbane-156",
+  "project": "mortgage-broker-north-brisbane-timeline-ae651e65cd473878131937e",
+  "parent_t1_ref": "homeloanbrokernorthbrisbane-013",
+  "node_role": "buffer",
+  "money_target": "homeloanbrokernorthbrisbane.com.au",
+  "primary_kw": "mortgage broker north brisbane timeline",
+  "intended_url": "https://aumedia.neocities.org/mortgage-broker-north-brisbane-timeline-ae651e65cd473878131937e/",
+  "tier": "T2",
+  "writeback_nonce": "aab5c03183b57eb1",
+  "links": [
+    {
+      "target_url": "https://sites-e470-1.web.app/mortgage-broker-north-brisbane-013/",
+      "anchor": "Mortgage Broker North Brisbane: A Practical Borrower Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
